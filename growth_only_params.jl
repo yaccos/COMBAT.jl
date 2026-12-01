@@ -35,8 +35,8 @@ function growth_only_params(initial_antibiotic_concentration=4.0u"mg/L", initial
     n_targets = 55000/cell
 
     # Times, not directly mentioned in the paper
-    treatment_length = 24.0u"hr" |> u"s" # we convert it right now in order to avoid type conversion when simulating
-    tsave = 0u"s":1u"minute":treatment_length .|> u"s" # Saves the evolution of the system for each minute
+    treatment_length = 24.0u"hr" |> u"hr" # we convert it right now in order to avoid type conversion when simulating
+    tsave = 0u"s":1u"minute":treatment_length .|> u"hr" # Saves the evolution of the system for each minute
 
 
     # Constants
