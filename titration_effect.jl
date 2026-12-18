@@ -9,7 +9,7 @@ md"# The titration effect of specific binding for tetracycline"
 
 # ╔═╡ f9f9f925-0db3-454b-afbb-4c142e1dcdd6
 md"
-We consider the bacteriostatic model described by the paper \"Classical kinetics can explain complex patterns of antibiotic action\" (Wiesch et *al* 2015)
+We consider the bacteriostatic model described by the paper \"Classical kinetics can explain complex patterns of antibiotic action\" (Wiesch et *al* 2015), described in Supplementary Section 2.1. Our focus will on how this model creates the inoculum effect of Figure 2 where *Escherichia coli* is exposed to tetracycline.
 "
 
 # ╔═╡ 83683b51-2a8a-43a5-b6ee-61cfa0ce1322
