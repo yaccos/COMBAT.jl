@@ -25,18 +25,18 @@ Arguments:
 function growth_only_params(initial_antibiotic_concentration=4.0u"mg/L", initial_bacterial_density=1e6cell/u"mL")
     # From describtion of models fitted from experimental data
     critical_ribosome_fraction = 2.6u"percent" |> NoUnits
-    cell_membrane_permability = 2.0e-11u"1/s" |> u"hr^-1"
-    unspecific_association_rate = 50.0u"1/s" |> u"hr^-1"
-    unspecific_dissociation_rate = 0.99u"1/s" |> u"hr^-1"
+    cell_membrane_permability = 2.0e-11u"1/s" |> u"s^-1"
+    unspecific_association_rate = 50.0u"1/s" |> u"s^-1"
+    unspecific_dissociation_rate = 0.99u"1/s" |> u"s^-1"
 
     # From Table S3
-    k_f = 3.0e5u"1/M/s" |> u"M^-1*hr^-1"
-    k_r = 0.5u"1/s" |> u"hr^-1" # The range 0.33-0.96 1/s is given in the table
+    k_f = 3.0e5u"1/M/s" |> u"M^-1*s^-1"
+    k_r = 0.5u"1/s" |> u"s^-1" # The range 0.33-0.96 1/s is given in the table
     n_targets = 55000/cell
 
     # Times, not directly mentioned in the paper
-    treatment_length = 24.0u"hr" |> u"hr" # we convert it right now in order to avoid type conversion when simulating
-    tsave = 0u"s":1u"minute":treatment_length .|> u"hr" # Saves the evolution of the system for each minute
+    treatment_length = 24.0u"hr" |> u"s" # we convert it right now in order to avoid type conversion when simulating
+    tsave = 0u"s":1u"minute":treatment_length .|> u"s" # Saves the evolution of the system for each minute
 
 
     # Constants
